@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prática 5 - Cadastro de Usuário</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="topo">
+        <h1>Cadastro de Usuário</h1>
+        <p>Sistema de cadastro de usuários</p>
+    </header>
+
+    <main class="principal">
+        <section class="card-cadastro">
+            <div class="apresentacao">
+                <h2>Crie sua conta</h2>
+                <p>
+                    Preencha o formulário com seus dados para realizar o cadastro.
+                    Todos os campos marcados são importantes para validação.
+                </p>
+            </div>
+
+            <form id="formCadastro" novalidate>
+                <fieldset>
+                    <legend>Dados pessoais</legend>
+
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo">
+                    <p id="msgNome" class="mensagem"></p>
+
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="nome@email.com">
+                    <p id="msgEmail" class="mensagem"></p>
+
+                    <label for="nascimento">Data de nascimento</label>
+                    <input type="date" id="nascimento" name="nascimento">
+                    <p id="msgNascimento" class="mensagem"></p>
+
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(21) 99999-9999">
+                    <p id="msgTelefone" class="mensagem"></p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Dados de acesso</legend>
+
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha" name="senha" placeholder="Crie uma senha">
+                    <p id="msgSenha" class="mensagem"></p>
+
+                    <label for="confirmarSenha">Confirmar senha</label>
+                    <input type="password" id="confirmarSenha" name="confirmarSenha" placeholder="Repita sua senha">
+                    <p id="msgConfirmarSenha" class="mensagem"></p>
+
+                    <label for="perfil">Perfil de cadastro</label>
+                    <select id="perfil" name="perfil">
+                        <option value="">Selecione...</option>
+                        <option value="aluno">Aluno</option>
+                        <option value="cliente">Cliente</option>
+                        <option value="visitante">Visitante</option>
+                    </select>
+                    <p id="msgPerfil" class="mensagem"></p>
+                </fieldset>
+
+                <div class="termos">
+                    <label class="check">
+                        <input type="checkbox" id="termos" name="termos">
+                        Li e aceito os termos de uso.
+                    </label>
+                    <p id="msgTermos" class="mensagem"></p>
+                </div>
+
+                <button type="submit">Cadastrar</button>
+                <p id="msgFinal" class="mensagem-final"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>Powerd by Matheus Pimenta®</p>
+        <p>Todos os direitos reservados</p>    
+    </footer>
+</body>
+</html>
